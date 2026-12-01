@@ -2,7 +2,7 @@
 
 ## Shared baseline for the collaboration exercise
 
-The final conflict result is: shared baseline.
+The final conflict result is: collaborator version A.
 
 ## Commands used so far
 
