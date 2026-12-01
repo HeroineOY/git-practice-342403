@@ -2,7 +2,16 @@
 
 ## Shared baseline for the collaboration exercise
 
-The final conflict result is: repository owner version B.
+The final conflict result combines collaborator version A and repository owner version B.
+
+## Conflict exercise record
+
+- Shared starting line: `The final conflict result is: shared baseline.`
+- OxygenOY's version A commit: [1569495](https://github.com/HeroineOY/git-practice-342403/commit/1569495937059658adbd8fd440e1d99ac61c03df), proposed `collaborator version A`.
+- Repository owner's version B commit: [37fdccb](https://github.com/HeroineOY/git-practice-342403/commit/37fdccb645a314d29616863335e423ba8c525238), proposed `repository owner version B`.
+- Git reported `CONFLICT (content): Merge conflict in practice.md` when `main` was merged into `collaboration/conflict-a`.
+- Resolution: combine both proposals in the final line so the log records both contributors' input.
+- OxygenOY opened [PR #2](https://github.com/HeroineOY/git-practice-342403/pull/2); it remains the PR for the conflict exercise.
 
 ## Commands used so far
 
