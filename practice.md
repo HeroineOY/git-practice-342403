@@ -18,4 +18,16 @@ git add README.md
 git commit -m "docs: describe practice exercise goals"
 ```
 
-The personal feature branch still needs its second meaningful commit, push, pull request, review, and merge.
+The personal feature branch contains two meaningful commits and was merged through [PR #1](https://github.com/HeroineOY/git-practice-342403/pull/1). The PR is now merged into `main`.
+
+Additional commands used for the personal PR and synchronization:
+
+```text
+git push -u origin feature/intro
+gh pr create --repo HeroineOY/git-practice-342403 --base main --head feature/intro
+gh pr merge 1 --repo HeroineOY/git-practice-342403 --merge
+git switch main
+git pull --ff-only
+```
+
+The shared baseline line above is unchanged. The collaboration and conflict-resolution exercise is pending the classmate's branch and PR.
