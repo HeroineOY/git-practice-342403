@@ -10,8 +10,8 @@ The final conflict result combines collaborator version A and repository owner v
 - OxygenOY's version A commit: [1569495](https://github.com/HeroineOY/git-practice-342403/commit/1569495937059658adbd8fd440e1d99ac61c03df), proposed `collaborator version A`.
 - Repository owner's version B commit: [37fdccb](https://github.com/HeroineOY/git-practice-342403/commit/37fdccb645a314d29616863335e423ba8c525238), proposed `repository owner version B`.
 - Git reported `CONFLICT (content): Merge conflict in practice.md` when `main` was merged into `collaboration/conflict-a`.
-- Resolution: combine both proposals in the final line so the log records both contributors' input.
-- OxygenOY opened [PR #2](https://github.com/HeroineOY/git-practice-342403/pull/2); it remains the PR for the conflict exercise.
+- Resolution commit: [dc62e3e](https://github.com/HeroineOY/git-practice-342403/commit/dc62e3e832fce73896b0c6760117fc5436e2bf96). I chose to combine both proposals so the final line records both contributors' input.
+- OxygenOY opened [PR #2](https://github.com/HeroineOY/git-practice-342403/pull/2); it was merged into `main` as [4e0f7a5](https://github.com/HeroineOY/git-practice-342403/commit/4e0f7a59b125a736a4eb7149b0a5250993362416).
 
 ## Commands used so far
 
@@ -39,4 +39,20 @@ git switch main
 git pull --ff-only
 ```
 
-The shared baseline line above is unchanged. The collaboration and conflict-resolution exercise is pending the classmate's branch and PR.
+The shared baseline has been resolved and PR #2 is merged. The final line combines version A and version B.
+
+Commands used for the collaboration conflict exercise:
+
+```text
+git fetch origin
+git switch --track origin/collaboration/conflict-a
+git merge main
+git diff --check
+git add practice.md
+git diff --cached --check
+git commit -m "docs: resolve collaboration merge conflict"
+git push origin collaboration/conflict-a
+gh pr merge 2 --repo HeroineOY/git-practice-342403 --merge
+git switch main
+git pull --ff-only
+```
