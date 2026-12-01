@@ -2,7 +2,7 @@
 
 ## Shared baseline for the collaboration exercise
 
-The final conflict result is: shared baseline.
+The final conflict result is: repository owner version B.
 
 ## Commands used so far
 
